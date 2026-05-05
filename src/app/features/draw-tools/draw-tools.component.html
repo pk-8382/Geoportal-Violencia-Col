@@ -1,0 +1,18 @@
+<section class="draw-tools">
+  <h2 class="draw-tools__title">Dibujos</h2>
+  <p class="draw-tools__hint">
+    Usá los controles del mapa (barra lateral del visor) para marcar puntos, líneas o polígonos. Los trazos son
+    temporales.
+  </p>
+  <div class="draw-tools__list">
+    @for (f of features$ | async; track f.id) {
+      <div class="draw-row">
+        <span class="draw-row__label">{{ f.geometry.type }}</span>
+        <button type="button" (click)="remove(f.id)">Eliminar</button>
+      </div>
+    } @empty {
+      <p class="draw-tools__empty">No hay dibujos en el mapa.</p>
+    }
+  </div>
+  <button type="button" class="draw-tools__clear" (click)="clearAll()">Borrar todos</button>
+</section>

@@ -1,0 +1,20 @@
+.layer-panel__title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 6px;
+  color: var(--gp-text);
+}
+
+.layer-panel__hint {
+  font-size: 0.8125rem;
+  color: var(--gp-text-muted);
+  margin: 0 0 14px;
+  line-height: 1.45;
+}
+
+.layer-panel__list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}

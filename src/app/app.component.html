@@ -1,0 +1,39 @@
+<div class="app-shell">
+  <header class="app-toolbar">
+    <h1 class="app-toolbar__title">{{ title }}</h1>
+    <app-toolbar />
+  </header>
+
+  <button
+    type="button"
+    class="control-panel__toggle"
+    (click)="toggleSide()"
+    [attr.aria-expanded]="!sideCollapsed"
+    aria-controls="control-panel"
+  >
+    {{ sideCollapsed ? 'Mostrar panel' : 'Ocultar panel' }}
+  </button>
+
+  <div class="app-main">
+    <aside
+      id="control-panel"
+      class="control-panel"
+      [class.collapsed]="sideCollapsed"
+    >
+      <div class="control-panel__inner">
+        <app-layer-panel />
+        <app-draw-tools />
+      </div>
+    </aside>
+
+    <section class="map-stage" aria-label="Área del mapa">
+      <app-map-viewer />
+    </section>
+
+    <aside class="info-panel" aria-label="Datos del elemento">
+      <app-info-panel />
+    </aside>
+  </div>
+
+  <app-toast-host />
+</div>

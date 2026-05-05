@@ -1,0 +1,13 @@
+<label class="layer-item">
+  <input
+    type="checkbox"
+    [checked]="layer.visible"
+    [disabled]="layer.loading"
+    (change)="onToggle()"
+  />
+  <span class="layer-item__swatch" [style.background]="swatchColor()"></span>
+  <span class="layer-item__name">{{ layer.name }}</span>
+  @if (layer.loading) {
+    <span class="layer-item__spinner" aria-hidden="true"></span>
+  }
+</label>

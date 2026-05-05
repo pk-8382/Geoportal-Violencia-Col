@@ -1,0 +1,9 @@
+<section class="layer-panel">
+  <h2 class="layer-panel__title">Capas</h2>
+  <p class="layer-panel__hint">Activá o desactivá las siete capas del geoportal.</p>
+  <div class="layer-panel__list">
+    @for (layer of layers$ | async; track layer.id) {
+      <app-layer-item [layer]="layer" (toggle)="onToggle($event)" />
+    }
+  </div>
+</section>

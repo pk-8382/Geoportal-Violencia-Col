@@ -1,0 +1,68 @@
+.leaflet-container {
+  font-family: var(--gp-font-sans, inherit);
+  background: #dfe4e8;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: var(--gp-radius-md, 10px);
+  box-shadow: var(--gp-shadow-md, 0 4px 20px rgba(15, 23, 42, 0.12));
+  border: 1px solid var(--gp-border-subtle, #e2e7ee);
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--gp-text, #0f172a);
+}
+
+.leaflet-popup-tip {
+  box-shadow: none;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px;
+  color: var(--gp-text-muted, #475569);
+  background: rgba(251, 252, 253, 0.92) !important;
+  border-radius: var(--gp-radius-sm, 6px) 0 0 0;
+  padding: 2px 8px !important;
+}
+
+.marker-cluster-small,
+.marker-cluster-medium,
+.marker-cluster-large {
+  background-clip: padding-box;
+  border-radius: 50%;
+}
+
+.marker-cluster-small div,
+.marker-cluster-medium div,
+.marker-cluster-large div {
+  font-family: var(--gp-font-sans, inherit);
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+.marker-cluster-small {
+  background-color: rgba(14, 116, 144, 0.45);
+}
+
+.marker-cluster-small div {
+  background-color: rgba(14, 116, 144, 0.88);
+}
+
+.marker-cluster-medium {
+  background-color: rgba(15, 118, 110, 0.4);
+}
+
+.marker-cluster-medium div {
+  background-color: rgba(15, 118, 110, 0.88);
+}
+
+.marker-cluster-large {
+  background-color: rgba(21, 94, 117, 0.38);
+}
+
+.marker-cluster-large div {
+  background-color: rgba(21, 94, 117, 0.92);
+}

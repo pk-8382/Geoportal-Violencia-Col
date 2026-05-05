@@ -1,0 +1,23 @@
+@if (selection$ | async; as sel) {
+  <section class="info-panel-inner">
+    <header class="info-panel-inner__head">
+      <div>
+        <h2 class="info-panel-inner__title">{{ sel.layerName }}</h2>
+        <p class="info-panel-inner__sub">ID: {{ sel.externalId }}</p>
+      </div>
+      <button type="button" class="info-panel-inner__close" (click)="close()">Cerrar</button>
+    </header>
+    <table class="info-table">
+      <tbody>
+        @for (row of rows(sel); track row.label) {
+          <tr>
+            <th>{{ row.label }}</th>
+            <td>{{ row.value }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </section>
+} @else {
+  <p class="info-panel-empty">Seleccioná un elemento en el mapa para ver sus datos.</p>
+}

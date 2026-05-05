@@ -1,0 +1,19 @@
+@use 'assets/styles/variables';
+@use 'assets/styles/tokens';
+@use 'assets/styles/leaflet-overrides';
+@use 'assets/styles/layout';
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--gp-font-sans);
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--gp-text);
+  background: var(--gp-surface);
+  -webkit-font-smoothing: antialiased;
+}

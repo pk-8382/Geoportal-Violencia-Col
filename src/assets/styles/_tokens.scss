@@ -1,0 +1,18 @@
+@use 'variables' as *;
+
+:root {
+  --gp-font-sans: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --gp-text: #{$color-text};
+  --gp-text-muted: #{$color-text-muted};
+  --gp-surface: #{$color-surface};
+  --gp-panel: #{$color-panel};
+  --gp-border: #{$color-border};
+  --gp-border-subtle: #{$color-border-subtle};
+  --gp-accent: #{$color-accent};
+  --gp-accent-muted: #{$color-accent-muted};
+  --gp-shadow-sm: #{$shadow-sm};
+  --gp-shadow-md: #{$shadow-md};
+  --gp-radius-sm: #{$radius-sm};
+  --gp-radius-md: #{$radius-md};
+  --gp-focus-ring: 0 0 0 3px rgba(14, 116, 144, 0.28);
+}
